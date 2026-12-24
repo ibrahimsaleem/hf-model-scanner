@@ -1,0 +1,41 @@
+{
+  "target": "prajjwal1/bert-tiny",
+  "score": 15,
+  "verdict": "REVIEW",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 345
+    },
+    {
+      "path": "README.md",
+      "bytes": 2560
+    },
+    {
+      "path": "config.json",
+      "bytes": 285
+    },
+    {
+      "path": "pytorch_model.bin",
+      "bytes": 17756393
+    },
+    {
+      "path": "vocab.txt",
+      "bytes": 231508
+    }
+  ],
+  "findings": [
+    {
+      "severity": "medium",
+      "code": "pickle-only",
+      "file": "(repo)",
+      "message": "weights ship only as pickle, no safetensors alternative"
+    },
+    {
+      "severity": "info",
+      "code": "pickle-format",
+      "file": "pytorch_model.bin",
+      "message": "weights stored as pickle; prefer safetensors"
+    }
+  ]
+}

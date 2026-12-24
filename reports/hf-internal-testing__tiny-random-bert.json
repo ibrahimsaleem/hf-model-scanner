@@ -1,0 +1,55 @@
+{
+  "target": "hf-internal-testing/tiny-random-bert",
+  "score": 0,
+  "verdict": "NO FINDINGS",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 737
+    },
+    {
+      "path": "config.json",
+      "bytes": 548
+    },
+    {
+      "path": "model.safetensors",
+      "bytes": 520212
+    },
+    {
+      "path": "pytorch_model.bin",
+      "bytes": 540217
+    },
+    {
+      "path": "special_tokens_map.json",
+      "bytes": 112
+    },
+    {
+      "path": "tf_model.h5",
+      "bytes": 26654536
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 12930
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 321
+    },
+    {
+      "path": "vocab.txt",
+      "bytes": 4679
+    },
+    {
+      "path": "onnx/model.onnx",
+      "bytes": 449599
+    }
+  ],
+  "findings": [
+    {
+      "severity": "info",
+      "code": "pickle-format",
+      "file": "pytorch_model.bin",
+      "message": "weights stored as pickle; prefer safetensors"
+    }
+  ]
+}
