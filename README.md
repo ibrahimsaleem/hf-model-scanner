@@ -4,6 +4,8 @@
 
 **Scan the model before you load it.** A static scanner for Hugging Face model repos. It reads pickle opcodes without unpickling, checks safetensors headers, and flags repo files and configs that turn "download a model" into "run someone's code". Pure Python standard library, no API keys, and it never executes anything it scans.
 
+<img src="docs/diagram.png" alt="How the scanner reads a model repo without loading it" width="600">
+
 ## Problem
 `torch.load` on a `.bin` or `.pt` file runs whatever the pickle says. A model repo can also ship `auto_map` + `trust_remote_code` python, executables, or a Jinja `chat_template` written to escape its sandbox. Most people find out after loading.
 
